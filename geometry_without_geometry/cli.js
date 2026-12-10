@@ -1,0 +1,7 @@
+#!/usr/bin/env node
+'use strict';const fs=require('node:fs'),G=require('./engine.js');
+const [path,kind='projection',out='result.json']=process.argv.slice(2);if(!path||!['projection','section','micro'].includes(kind)){console.error('Usage: node cli.js OBJECT.json [projection|section|micro] [output.json]');process.exit(2);}
+const obj=JSON.parse(fs.readFileSync(path,'utf8')),m=G.model(obj),v=obj.view||{},c=G.camera(v.yaw??246,v.pitch??-41,v.stretch??1,v.shear??0),t=performance.now();let result;
+if(kind==='projection'){const bound=Math.max(...[c.pu,c.pv].map(a=>Math.max(...m.digits.map(d=>Math.abs(d.reduce((z,x,i)=>z+x*a[i],0))))*m.sum+m.spec.radius*Math.hypot(...a)));const r=G.projection(m,c,v.resolution??256,Math.max(.1,2.35*bound*m.scale));result={resolution:r.N,period:r.window,normalized_mass_sum:r.total,frequency_samples:r.samples,leaf_intersections:0,detector_values_row_major:Array.from(r.data)};}
+else{const micro=kind==='micro',r=G.section(m,c,{N:512,zoom:micro?Math.max(1,m.extent/8):10**(v.zoomLog10??0),offset:micro?0:(v.offset??0),focus:micro?'anchor':v.focus??'center',anchorIndex:v.anchorIndex??0,pan:micro?[0,0]:v.pan??[0,0],collapse:v.collapse??true});result={...r,coordinate_system:'ellipse centers/radii and bound rectangles in detector pixels; ellipse angle radians clockwise in y-down image'};}
+fs.writeFileSync(out,JSON.stringify({schema:'gwg.render.v1',mode:kind,object:m.spec,implicit_spheres:m.count.toString(),expression_factors:m.factors,compute_ms:performance.now()-t,result},null,2));console.log(out);

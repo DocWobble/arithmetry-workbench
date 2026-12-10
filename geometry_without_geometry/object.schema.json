@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gwg:fcc:factorized:v1",
+  "title": "Geometry Without Geometry — factorized FCC object",
+  "type": "object",
+  "required": ["schema", "name", "radix", "depth", "digits", "radius"],
+  "properties": {
+    "schema": {"const": "gwg.fcc.factorized.v1"},
+    "name": {"type": "string", "maxLength": 100},
+    "radix": {"type": "integer", "minimum": 2, "maximum": 8},
+    "depth": {"type": "integer", "minimum": 1, "maximum": 30},
+    "digits": {"type": "array", "minItems": 2, "maxItems": 32, "uniqueItems": true, "items": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "integer", "minimum": -16, "maximum": 16}}},
+    "radius": {"type": "number", "exclusiveMinimum": 0, "maximum": 0.7071067811865476},
+    "view": {"type": "object", "properties": {
+      "mode": {"enum": ["projection", "section", "micro"]},
+      "yaw": {"type": "number", "minimum": 0, "maximum": 360}, "pitch": {"type": "number", "minimum": -90, "maximum": 90},
+      "stretch": {"type": "number", "minimum": 0.5, "maximum": 1.8}, "shear": {"type": "number", "minimum": -0.6, "maximum": 0.6},
+      "resolution": {"enum": [128,256,512]}, "zoomLog10": {"type": "number", "minimum": 0}, "offset": {"type": "number", "minimum": -1, "maximum": 1},
+      "focus": {"enum": ["center", "anchor"]}, "anchorIndex": {"type": "integer", "minimum": 0}, "pan": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number"}}, "collapse": {"type": "boolean"}
+    }, "additionalProperties": false}
+  },
+  "additionalProperties": false,
+  "$comment": "Additional semantic constraints enforced by engine.validate: digit sums even; distinct digit residues in primitive FCC basis modulo radix; coordinate bound <= 2^47. The JSON Schema alone does not check these constraints."
+}

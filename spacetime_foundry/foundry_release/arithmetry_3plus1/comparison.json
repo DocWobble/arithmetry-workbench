@@ -1,0 +1,43 @@
+{
+  "maxValueCompressionError": 3.5699887490636684e-11,
+  "maxJetCompressionError": 1.616929217410773e-7,
+  "maxPlaneError": 3.774758283725532e-15,
+  "maxMetricChange": 0.000916558754988861,
+  "maxElectricCovectorDifference": 0.000018044678750904486,
+  "maxMagneticTwoFormDifference": 0.0000015850658410532237,
+  "referenceMagneticTwoFormPeak": 0.2459323918157845,
+  "minimumSampledSpatialDet": 1.0068158857311347,
+  "maxRiemannComponent": 0.09420283069223999,
+  "byTime": [
+    {
+      "t": 0,
+      "maxPotential": 0,
+      "maxElectricCovector": 0,
+      "maxSpatialF": 0
+    },
+    {
+      "t": 0.025,
+      "maxPotential": 1.88569145020967e-9,
+      "maxElectricCovector": 3.0126785284523283e-7,
+      "maxSpatialF": 6.5543729887984625e-9
+    },
+    {
+      "t": 0.05,
+      "maxPotential": 2.9906566910431476e-8,
+      "maxElectricCovector": 0.000002378481368185692,
+      "maxSpatialF": 1.0368334751875707e-7
+    },
+    {
+      "t": 0.075,
+      "maxPotential": 1.4919666908169704e-7,
+      "maxElectricCovector": 0.000007852090906097786,
+      "maxSpatialF": 5.150308057533248e-7
+    },
+    {
+      "t": 0.1,
+      "maxPotential": 4.6195223210587777e-7,
+      "maxElectricCovector": 0.000018044678750904486,
+      "maxSpatialF": 0.0000015850658410532237
+    }
+  ]
+}

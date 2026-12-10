@@ -1,0 +1,50 @@
+{
+  "schema": "gwg.tests.v1",
+  "checks": 2268,
+  "max_fourier_absolute_error": 5.552362007279845e-16,
+  "max_section_center_error_pixels": 2.842170943040401e-14,
+  "benchmarks": [
+    {
+      "depth": 4,
+      "spheres": "256",
+      "factors": 4,
+      "projection_ms": 97.64273700000001,
+      "frequency_samples": 65536,
+      "projection_mass": 0.9999999999999865,
+      "microscope_nodes": 73,
+      "microscope_leaves": 21
+    },
+    {
+      "depth": 12,
+      "spheres": "16777216",
+      "factors": 12,
+      "projection_ms": 85.10600600000001,
+      "frequency_samples": 65536,
+      "projection_mass": 1.0000000000000029,
+      "microscope_nodes": 141,
+      "microscope_leaves": 24
+    },
+    {
+      "depth": 20,
+      "spheres": "1099511627776",
+      "factors": 20,
+      "projection_ms": 107.491532,
+      "frequency_samples": 65536,
+      "projection_mass": 0.9999999999999954,
+      "microscope_nodes": 173,
+      "microscope_leaves": 24
+    },
+    {
+      "depth": 30,
+      "spheres": "1152921504606846976",
+      "factors": 30,
+      "projection_ms": 138.22121200000004,
+      "frequency_samples": 65536,
+      "projection_mass": 1.0000000000000018,
+      "microscope_nodes": 213,
+      "microscope_leaves": 24
+    }
+  ],
+  "environment": "v22.16.0",
+  "notes": "Node engine timing, one run per depth; no canvas drawing. Explicit low-depth comparisons are verification only."
+}

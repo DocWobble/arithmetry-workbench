@@ -1,0 +1,29 @@
+{
+  "schema": "gwg.fcc.factorized.v1",
+  "name": "Tetrahedral recursion",
+  "radix": 2,
+  "depth": 12,
+  "digits": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ]
+  ],
+  "radius": 0.7071067811865476
+}

@@ -1,0 +1,82 @@
+[
+  { t0: 1, end: 3.4, error: 9.219730201515119e-7, accepted: false },
+  { t0: 1, end: 2.2, error: 1.162165685908434e-8, accepted: true },
+  {
+    t0: 2.2,
+    end: 3.3000000000000003,
+    error: 9.432909960083169e-9,
+    accepted: true
+  },
+  {
+    t0: 3.3000000000000003,
+    end: 3.4,
+    error: 1.0973661634938736e-7,
+    accepted: true
+  }
+] [ 2.912836638557792e-12, 3.4315106312021726e-11 ] 0.8612734419999999
+{'method': 'DOP853 Fourier pseudospectral, 128 nodes', 'seconds': 0.13051640799994857, 'nfev': 1457, 'steps': 97, 'maxAbsoluteDifferences': {'p': 9.103657497983031e-12, 'q': 3.32495142529865e-12, 'l': 1.927047410532623e-11, 'pt': 5.014387516322216e-11, 'qt': 6.654010675788413e-11}, 'events': 6528}
+{
+  n: 25,
+  order: 8,
+  amp: 0.25,
+  coupling: 1,
+  T: 0.1,
+  initial: 6.295349136778428e-8,
+  maxEinstein: 2.0506226027124097e-7,
+  rmsEinstein: 4.926282153425542e-8,
+  maxMaxwell: 8.066048931171073e-8,
+  rmsMaxwell: 1.8484495470159118e-8,
+  maxScalar: 4.1549199424669586e-7,
+  sourceScale: 0.09264206592004368,
+  events: 96,
+  seconds: 1.705483250999805
+}
+{
+  n: 21,
+  order: 8,
+  amp: 0.5,
+  coupling: 1,
+  T: 0.1,
+  initial: 8.99850019994014e-7,
+  maxEinstein: 0.0000013972795600281085,
+  rmsEinstein: 4.4148320594443945e-7,
+  maxMaxwell: 3.44271691776582e-7,
+  rmsMaxwell: 1.098965924754664e-7,
+  maxScalar: 0.000002133922801822452,
+  sourceScale: 0.354512971372006,
+  events: 96,
+  seconds: 0.8451396620000651
+}
+{
+  n: 13,
+  order: 4,
+  amp: 0,
+  coupling: 1,
+  T: 0.1,
+  initial: 2.5473696103395704e-14,
+  maxEinstein: 7.654885996422934e-14,
+  rmsEinstein: 4.017096048202293e-14,
+  maxMaxwell: 0,
+  rmsMaxwell: 0,
+  maxScalar: 2.2347839655208026e-13,
+  sourceScale: 0,
+  events: 96,
+  seconds: 0.07915466100007507
+}
+{
+  n: 25,
+  order: 8,
+  amp: 0.25,
+  coupling: 1,
+  T: 0.1,
+  initial: 0.11063466256429572,
+  maxEinstein: 0.11533827567655373,
+  rmsEinstein: 0.04588154393854898,
+  maxMaxwell: 1.505173489857849e-7,
+  rmsMaxwell: 2.1300535398033197e-8,
+  maxScalar: 0.18538719833228978,
+  sourceScale: 0.09264230659054387,
+  events: 96,
+  seconds: 1.9666991049998614
+}
+PASS: TT arithmetic, zero field, native off-node residual, recomputed references

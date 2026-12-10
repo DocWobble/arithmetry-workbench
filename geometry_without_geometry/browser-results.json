@@ -1,0 +1,82 @@
+{
+  "initial": {
+    "schema": "gwg.metrics.v1",
+    "mode": "projection",
+    "implicit_spheres": "16777216",
+    "expression_factors": 12,
+    "geometry_json_bytes": 157,
+    "compute_ms": 122.30000000004657,
+    "timing_scope": "engine only; excludes canvas drawing and UI",
+    "frequency_samples": 65536,
+    "complex_factor_evaluations": 786432,
+    "digit_phase_terms": 3145728,
+    "leaf_intersections": 0,
+    "leaf_nodes_visited": 0,
+    "normalized_mass_sum": 1,
+    "detector_resolution": 256,
+    "detector_period": 1.0996067796335367
+  },
+  "big": {
+    "schema": "gwg.metrics.v1",
+    "mode": "projection",
+    "implicit_spheres": "1152921504606846976",
+    "expression_factors": 30,
+    "geometry_json_bytes": 157,
+    "compute_ms": 159.59999999997672,
+    "timing_scope": "engine only; excludes canvas drawing and UI",
+    "frequency_samples": 65536,
+    "complex_factor_evaluations": 1966080,
+    "digit_phase_terms": 7864320,
+    "leaf_intersections": 0,
+    "leaf_nodes_visited": 0,
+    "normalized_mass_sum": 0.9999999999999984,
+    "detector_resolution": 256,
+    "detector_period": 1.099591747137361
+  },
+  "micro": {
+    "schema": "gwg.metrics.v1",
+    "mode": "micro",
+    "implicit_spheres": "1152921504606846976",
+    "expression_factors": 30,
+    "geometry_json_bytes": 157,
+    "compute_ms": 1,
+    "timing_scope": "engine only; excludes canvas drawing and UI",
+    "leaf_intersections": 26,
+    "leaf_nodes_visited": 44,
+    "nodes_visited": 213,
+    "nodes_pruned": 134,
+    "subpixel_bounds": 0,
+    "truncated": false,
+    "view_width_lattice_units": 21.21634001644057,
+    "plane_coordinate": 206581366.41072616,
+    "focus_point": [
+      -322122547.5,
+      178956970.5,
+      107374182.5
+    ]
+  },
+  "section": {
+    "schema": "gwg.metrics.v1",
+    "mode": "section",
+    "implicit_spheres": "1152921504606846976",
+    "expression_factors": 30,
+    "geometry_json_bytes": 157,
+    "compute_ms": 0.5,
+    "timing_scope": "engine only; excludes canvas drawing and UI",
+    "leaf_intersections": 0,
+    "leaf_nodes_visited": 0,
+    "nodes_visited": 877,
+    "nodes_pruned": 456,
+    "subpixel_bounds": 202,
+    "truncated": false,
+    "view_width_lattice_units": 2380512503.119158,
+    "plane_coordinate": 0,
+    "focus_point": [
+      0,
+      0,
+      0
+    ]
+  },
+  "errors": [],
+  "json_round_trip": true
+}

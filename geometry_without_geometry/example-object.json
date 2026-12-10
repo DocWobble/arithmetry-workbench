@@ -1,0 +1,46 @@
+{
+  "schema": "gwg.fcc.factorized.v1",
+  "name": "Tetrahedral recursion",
+  "radix": 2,
+  "depth": 30,
+  "digits": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ]
+  ],
+  "radius": 0.7071067811865476,
+  "view": {
+    "mode": "projection",
+    "yaw": 246,
+    "pitch": -41,
+    "stretch": 1,
+    "shear": 0,
+    "resolution": 256,
+    "zoomLog10": 0,
+    "offset": 0,
+    "focus": "center",
+    "anchorIndex": 0,
+    "pan": [
+      0,
+      0
+    ],
+    "collapse": true
+  }
+}
